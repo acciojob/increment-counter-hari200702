@@ -1,7 +1,6 @@
-//your JS code here. If required.
 console.log("JavaScript connected!");
-const number=document.getElementById("numb")
-const button=document.getElementById("but")
+const number=document.getElementById("counter")
+const button=document.getElementById("'incrementBtn")
 
 button.addEventListener("click",function(event){
     alert(number.innerText);
